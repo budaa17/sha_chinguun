@@ -1,0 +1,177 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "fullName": "System Admin",
+      "email": "admin@lms.mn",
+      "password": "1234",
+      "role": "ADMIN",
+      "active": true
+    },
+    {
+      "id": "u2",
+      "fullName": "Bat Teacher",
+      "email": "teacher@lms.mn",
+      "password": "1234",
+      "role": "TEACHER",
+      "active": true
+    },
+    {
+      "id": "u3",
+      "fullName": "Saraa Student",
+      "email": "student@lms.mn",
+      "password": "1234",
+      "role": "STUDENT",
+      "active": true
+    },
+    {
+      "id": "u4",
+      "fullName": "Nomin Student",
+      "email": "nomin@lms.mn",
+      "password": "1234",
+      "role": "STUDENT",
+      "active": true
+    },
+    {
+      "id": "O35Y7X0Qjac",
+      "fullName": "chingun",
+      "email": "chingunchingun46@gmail.com",
+      "password": "1234",
+      "role": "STUDENT",
+      "active": true
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "React хөгжүүлэлтийн үндэс",
+      "description": "Component бүтэц, hook ашиглалт, route хамгаалалт болон state удирдлагын суурь ойлголтууд.",
+      "category": "Вэб хөгжүүлэлт",
+      "teacherId": "u2",
+      "teacherName": "Bat Teacher"
+    },
+    {
+      "id": "c2",
+      "title": "Програм хангамжийн тестийн үндэс",
+      "description": "Unit тест, integration тест болон тестийн стратегийн анхан шатны ойлголт, хэрэгжилт.",
+      "category": "Чанарын баталгаа",
+      "teacherId": "u2",
+      "teacherName": "Bat Teacher"
+    },
+    {
+      "title": "python",
+      "description": "nvjarjviarejv",
+      "category": "web",
+      "teacherId": "u2",
+      "teacherName": "Bat Teacher",
+      "id": "G0tPTXRalis"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a1",
+      "courseId": "c1",
+      "title": "Route хамгаалалт хийх",
+      "description": "Role-д суурилсан protected route үүсгэж, зөв redirect логик хэрэгжүүлэх.",
+      "dueDate": "2026-05-20",
+      "createdBy": "u2"
+    },
+    {
+      "id": "a2",
+      "courseId": "c1",
+      "title": "Custom Hook даалгавар",
+      "description": "Дахин ашиглах боломжтой хамгийн багадаа 2 custom hook бичих.",
+      "dueDate": "2026-05-23",
+      "createdBy": "u2"
+    },
+    {
+      "id": "FccQZda6M_k",
+      "courseId": "G0tPTXRalis",
+      "title": "biy daalt",
+      "description": "1+1=?",
+      "dueDate": "2203-12-23",
+      "createdBy": "u2"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "e1",
+      "courseId": "c1",
+      "studentId": "u3",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "e2",
+      "courseId": "c1",
+      "studentId": "u4",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "e3",
+      "courseId": "c2",
+      "studentId": "u3",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "DAvbYCvHQfQ",
+      "courseId": "c1",
+      "studentId": "O35Y7X0Qjac",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "YzyOEm4HWa8",
+      "courseId": "c2",
+      "studentId": "O35Y7X0Qjac",
+      "status": "ACTIVE"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "s1",
+      "assignmentId": "a1",
+      "courseId": "c1",
+      "studentId": "u3",
+      "content": "ProtectedRoute болон RoleRoute компонентуудыг шаардлагын дагуу хэрэгжүүлсэн.",
+      "submittedAt": "2026-04-30T09:00:00.000Z"
+    },
+    {
+      "id": "VA9lMVrObyU",
+      "courseId": "c1",
+      "assignmentId": "a1",
+      "studentId": "O35Y7X0Qjac",
+      "content": "foijfirejg",
+      "submittedAt": "2026-05-01T02:07:49.705Z"
+    },
+    {
+      "id": "FP2O_NPuhpk",
+      "courseId": "c1",
+      "assignmentId": "a2",
+      "studentId": "O35Y7X0Qjac",
+      "content": "asuudalguiirwjfirewj",
+      "submittedAt": "2026-05-01T02:07:53.831Z"
+    }
+  ],
+  "grades": [
+    {
+      "id": "g1",
+      "courseId": "c1",
+      "assignmentId": "a1",
+      "studentId": "O35Y7X0Qjac",
+      "teacherId": "u2",
+      "score": 100,
+      "feedback": "Route guard болон role шалгалтыг цэвэр, ойлгомжтой хийсэн байна.",
+      "updatedAt": "2026-05-01T02:09:36.326Z"
+    },
+    {
+      "id": "nJLek32qJGI",
+      "courseId": "c1",
+      "assignmentId": "",
+      "studentId": "u4",
+      "teacherId": "u2",
+      "score": 50,
+      "feedback": "muuu hicheel nomoo hii",
+      "updatedAt": "2026-05-01T02:10:04.134Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
